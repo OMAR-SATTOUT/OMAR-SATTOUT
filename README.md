@@ -10,21 +10,41 @@ My goal is to become a **Full-Stack Web Developer**, build scalable applications
 
 ## 🚀 Tech Stack
 
-![Tech Stack](https://skillicons.dev/icons?i=html,css,js,tailwind,threejs,figma,react,materialui,redux&perline=7)
-
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge)
+![Core Frontend Stack](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,threejs&perline=7)
 
 ## 🛠️ Skills & Tools
 
-![Development Tools](https://skillicons.dev/icons?i=cpp,cs,py,mysql,git,github,vite,postman,npm,bootstrap,netlify&perline=7)
+![Development Tools](https://skillicons.dev/icons?i=cpp,cs,py,mysql,git,github,postman,npm,bootstrap,netlify,figma,materialui,visualstudio,vscode&perline=7)
 
 ### 🎨 Frontend Development
-- React Router
-- Context API
+
+- React.js & Component-Based Architecture
 - React Hooks
-- Axios
+- Context API
+- React Router
+- Tailwind CSS
 - Responsive Web Design
-- REST API Integration
+- Motion Animations
+- Three.js & 3D Web Experiences
+- i18next & react-i18next
+- RTL / LTR Layout Support
+- REST API Integration with Axios
+- Lucide React
+
+### 🎨 UI/UX Design
+
+- Figma — UI layouts, visual elements, and color palette design.
+
+### 🔧 Development Tools
+
+- Visual Studio & Visual Studio Code
+- Vite & npm
+- Git & GitHub
+- Postman
+- Browser Developer Tools
+- Terminal / Command Line
+- Netlify
+- Material UI & Bootstrap
 
 ### ⚙️ Backend Development
 - C# Backend Fundamentals
