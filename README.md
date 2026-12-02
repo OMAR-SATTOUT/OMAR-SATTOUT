@@ -14,7 +14,7 @@ My goal is to become a **Full-Stack Web Developer**, build scalable applications
 
 ## 🛠️ Skills & Tools
 
-![Development Tools](https://skillicons.dev/icons?i=cpp,cs,py,mysql,git,github,postman,npm,bootstrap,netlify,figma,materialui,visualstudio,vscode&perline=7)
+![Development Tools](https://skillicons.dev/icons?i=cpp,cs,py,mysql,git,github,postman,npm,bootstrap,netlify,figma,materialui&perline=7)
 
 ### 🎨 Frontend Development
 
