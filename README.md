@@ -115,7 +115,7 @@ A responsive bilingual SaaS landing page concept for a platform designed to help
 
 **Technologies:** React.js, JavaScript, Tailwind CSS, Vite, Three.js, Motion, i18next, React Router, Lucide React, and Figma.
 
-🔗 **[Link]** (https://clario-v1.netlify.app/)
+🔗 [**Link**](https://clario-v1.netlify.app/)
 
 *Note: Clario is a frontend landing page concept and a practical demonstration of the technologies and design concepts applied. It is not yet a fully functional SaaS product.*
 
