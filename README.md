@@ -101,6 +101,24 @@ Received a certificate of completion upon successfully completing the training p
 
 ## 💻 Featured Projects
 
+### 🚀 Clario — SaaS Landing Page
+
+A responsive bilingual SaaS landing page concept for a platform designed to help freelancers and small design teams manage client feedback and design approvals.
+
+- Designed the user interface, page layouts, visual elements, and color palette using Figma.
+- Developed the frontend using React.js, Tailwind CSS, and Vite.
+- Implemented English and Arabic localization with automatic RTL/LTR layout support using i18next.
+- Created animated user experiences using Motion for React.
+- Integrated an interactive 3D hero scene using Three.js.
+- Built responsive layouts, reusable UI components, and interactive FAQ sections.
+- Implemented client-side navigation using React Router.
+
+**Technologies:** React.js, JavaScript, Tailwind CSS, Vite, Three.js, Motion, i18next, React Router, Lucide React, and Figma.
+
+🔗 **[Link]** (https://clario-v1.netlify.app/)
+
+*Note: Clario is a frontend landing page concept and a practical demonstration of the technologies and design concepts applied. It is not yet a fully functional SaaS product.*
+
 ### ⭐ Social Media Web Application
 
 A social media web application built using vanilla JavaScript, HTML, and CSS.
