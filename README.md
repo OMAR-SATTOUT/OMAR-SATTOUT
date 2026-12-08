@@ -14,12 +14,13 @@ My goal is to become a **Full-Stack Web Developer**, build scalable applications
 
 ## 🛠️ Skills & Tools
 
-![Development Tools](https://skillicons.dev/icons?i=cpp,cs,py,nextjs,mysql,git,github,postman,npm,bootstrap,netlify,figma,materialui&perline=7)
+![Development Tools](https://skillicons.dev/icons?i=cpp,cs,py,nextjs,typescript,mysql,git,github,postman,npm,bootstrap,netlify,figma,materialui&perline=7)
 
 ### 🎨 Frontend Development
 
 - React.js & Component-Based Architecture
 - Next.js
+- TypeScript
 - React Hooks
 - Context API
 - React Router
