@@ -14,7 +14,7 @@ My goal is to become a **Full-Stack Web Developer**, build scalable applications
 
 ## 🛠️ Skills & Tools
 
-![Development Tools](https://skillicons.dev/icons?i=cpp,cs,py,nextjs,typescript,mysql,git,github,postman,npm,bootstrap,netlify,figma,materialui&perline=7)
+![Development Tools](https://skillicons.dev/icons?i=cpp,cs,py,php,nextjs,typescript,mysql,git,github,postman,npm,bootstrap,netlify,figma,materialui&perline=7)
 
 ### 🎨 Frontend Development
 
@@ -54,6 +54,7 @@ My goal is to become a **Full-Stack Web Developer**, build scalable applications
 - REST APIs
 - Authentication & Authorization
 - Backend Development with C# *(Currently Deepening)*
+- php
 
 ### 🗄️ Databases
 - Microsoft SQL Server
